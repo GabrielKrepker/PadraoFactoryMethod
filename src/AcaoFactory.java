@@ -5,7 +5,7 @@ public class AcaoFactory {
         Object objeto = null;
 
         try {
-            classe = Class.forName("factorymethod.Acao" + acao);
+            classe = Class.forName("Acao" + acao);
             objeto = classe.newInstance();
         } catch (Exception ex) {
             throw new IllegalArgumentException("Ação inexistente");
